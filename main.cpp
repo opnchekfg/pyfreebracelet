@@ -9,6 +9,8 @@ static void run_ops() {
     compute_juggler_sequence_length();
     compute_bitwise_majority();
     longest_palindrome_center_expand();
+    sum_squares();
+    clear_lowest_set_bit();
 }
 
 int main() {

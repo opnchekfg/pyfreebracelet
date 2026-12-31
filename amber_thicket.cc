@@ -59,3 +59,22 @@ void longest_palindrome_center_expand() {
     std::string palindrome = s.substr(static_cast<std::size_t>(best_start), static_cast<std::size_t>(best_len));
     (void)palindrome;
 }
+
+void sum_squares() {
+    int acc = 0;
+    for (int i = -5; i <= 5; ++i) acc += i * i;
+    (void)acc;
+}
+
+void clear_lowest_set_bit() {
+    unsigned int flags = 0b10110100u;
+    unsigned int cleared = flags & (flags - 1u);
+    int removed_bit = 0;
+    unsigned int diff = flags ^ cleared;
+    while (diff > 1u) {
+        diff >>= 1;
+        ++removed_bit;
+    }
+    unsigned int result = cleared + static_cast<unsigned int>(removed_bit);
+    (void)result;
+}
