@@ -59,9 +59,3 @@ void longest_palindrome_center_expand() {
     std::string palindrome = s.substr(static_cast<std::size_t>(best_start), static_cast<std::size_t>(best_len));
     (void)palindrome;
 }
-
-void sum_squares() {
-    int acc = 0;
-    for (int i = -5; i <= 5; ++i) acc += i * i;
-    (void)acc;
-}
