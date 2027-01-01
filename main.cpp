@@ -10,7 +10,6 @@ static void run_ops() {
     compute_bitwise_majority();
     longest_palindrome_center_expand();
     sum_squares();
-    clear_lowest_set_bit();
 }
 
 int main() {
